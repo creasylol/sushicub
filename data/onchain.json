@@ -1,14 +1,18 @@
 {
-  "fetched": 1797553974,
+  "fetched": 1797575609,
   "token": "0x053531b55b33528b143ba7de58f783dcfc1ca28c",
   "deployer": "0x50Dbb5Fcb0Df22F5F28286f914FbD18B0D2b8E00",
-  "tokenError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+  "name": "Sushicub",
+  "symbol": "SUSHICUB",
+  "decimals": 18,
+  "totalSupply": "1000000000000000000000000000",
+  "codeBytes": 1960,
   "stoa": {
     "control_usdg": {
       "status": 200,
       "ok": true,
       "error": null,
-      "amountOut": "14507889",
+      "amountOut": "14282413",
       "route": {
         "mid": null,
         "legs": [
