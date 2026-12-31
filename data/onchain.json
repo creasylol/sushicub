@@ -1,5 +1,5 @@
 {
-  "fetched": 1798684835,
+  "fetched": 1798714258,
   "token": "0x053531b55b33528b143ba7de58f783dcfc1ca28c",
   "deployer": "0x50Dbb5Fcb0Df22F5F28286f914FbD18B0D2b8E00",
   "name": "Sushicub",
@@ -9,20 +9,8 @@
   "codeBytes": 1960,
   "stoa": {
     "control_usdg": {
-      "status": 200,
-      "ok": true,
-      "error": null,
-      "amountOut": "16440840",
-      "route": {
-        "mid": null,
-        "legs": [
-          {
-            "venue": "0x14D7C15708AB051B7378Fd8fa8b88A79F69853a8",
-            "isPool": false,
-            "name": "Uniswap V3"
-          }
-        ]
-      }
+      "ok": false,
+      "error": "fetch failed"
     },
     "eth_0_0005": {
       "status": 422,
